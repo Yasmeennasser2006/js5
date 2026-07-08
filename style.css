@@ -1,0 +1,9 @@
+.vote{
+    top: 0;
+    right: 20px;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+    color: white;
+}
